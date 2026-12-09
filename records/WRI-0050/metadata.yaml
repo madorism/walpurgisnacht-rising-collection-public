@@ -1,0 +1,28 @@
+id: WRI-0050
+legacy_ids:
+- G20-CN01
+title_original: null
+title_zh: SCREEN α Vol.9｜宫本幸裕访谈（已有中文整理）
+type: interview
+published_at: null
+source_language: ja
+participants:
+- name: 宫本幸裕
+  role: interviewee
+byline: null
+sources: []
+raw_files: []
+translation:
+  basis: existing_translation
+  url: https://bgm.tv/blog/379868
+  credited_translator: null
+  method: unknown
+  note: 已有中文整理（AI翻译，个人校验）
+  review_note: 仅有中文转载；日文原页缺失，无法校验翻译准确性或原刊完整性
+status:
+  original: missing
+  completeness: unverified
+  translation: available
+  review: not_compared
+notes:
+- 仅有中文转载，未取得日文原页；完整性、篇目边界及原刊页码待核。

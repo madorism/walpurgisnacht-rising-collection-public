@@ -1,0 +1,30 @@
+name: 补充资料线索
+description: 分享采访、报道、刊物、节目或已有译文的出处
+title: "资料线索 · "
+body:
+  - type: input
+    id: material
+    attributes:
+      label: 篇名、刊物或节目
+      placeholder: SCREEN α Vol.9 的某篇采访
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 出处
+      description: 填写链接或馆藏信息。纸刊可写刊期及已知页码。
+    validations:
+      required: true
+  - type: input
+    id: related-record
+    attributes:
+      label: 关联记录或线索编号
+      placeholder: WRI-0050、PUB-0005 或 LEAD-A36
+  - type: textarea
+    id: scope
+    attributes:
+      label: 这条线索补充了什么
+      description: 可说明看到的是目录、正文、译文或影音入口，并注明仍待核实的信息。
+    validations:
+      required: true

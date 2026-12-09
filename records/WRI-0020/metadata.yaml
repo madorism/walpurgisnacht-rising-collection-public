@@ -1,0 +1,32 @@
+id: WRI-0020
+legacy_ids:
+- G08-A20
+title_original: 『まどか☆マギカ』最新作 悠木碧×斎藤千和 対談「笑っちゃうくらい人生が変わりました」
+title_zh: 悠木碧×斋藤千和｜笑到改变人生的双人对谈
+type: interview
+published_at: null
+source_language: ja
+participants:
+- name: 悠木碧
+  role: interviewee
+- name: 斋藤千和
+  role: interviewee
+byline: anan
+sources:
+- role: original_publication
+  urls:
+  - https://ananweb.jp/categories/entertainment/107926
+raw_files: []
+translation:
+  basis: original
+  method: ai
+  note: 本次依据所存原文由AI重译、逐段校订（非人工审定）
+  review_note: 按所存原文重译；保留采访问答与发言；网页导航、推荐区等不作为正文
+status:
+  original: available
+  completeness: unverified
+  translation: complete
+  review: ai_revised
+notes:
+- 沿用所存快照；本轮未重新访问核验全部原站
+- 按所存分页记录；本轮未逐页重抓

@@ -1,0 +1,10 @@
+id: WEB-0004
+name: Famitsu
+legacy_groups:
+- G09
+homepage: null
+reference_urls:
+- https://www.famitsu.com/article/202609/84592
+- https://www.famitsu.com/article/202610/86822?page=1
+notes:
+- 媒体采访、官方发布及第三方转载按文章来源区分；不将全部媒体内容标为官方发布。

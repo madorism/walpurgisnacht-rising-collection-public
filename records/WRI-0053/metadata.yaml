@@ -1,0 +1,28 @@
+id: WRI-0053
+legacy_ids:
+- G22-CN03
+title_original: null
+title_zh: 季刊エス Vol.95｜泥犬（异空间设计）
+type: design_commentary
+published_at: null
+source_language: ja
+participants:
+- name: 泥犬
+  role: contributor
+byline: null
+sources: []
+raw_files: []
+translation:
+  basis: existing_translation
+  url: https://bangumi.tv/blog/380397
+  credited_translator: null
+  method: unknown
+  note: 已有中文民译，转简体
+  review_note: 仅有中文转载；日文原页缺失，无法校验翻译准确性或原刊完整性
+status:
+  original: missing
+  completeness: unverified
+  translation: available
+  review: not_compared
+notes:
+- 仅有中文转载，未取得日文原页；完整性、篇目边界及原刊页码待核。

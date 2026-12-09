@@ -1,0 +1,30 @@
+name: 译文纠错
+description: 指出译文中的误译、漏译、术语或发言归属问题
+title: "译文纠错 · "
+body:
+  - type: input
+    id: record
+    attributes:
+      label: 篇名或记录编号
+      placeholder: WRI-0026 或文章标题
+    validations:
+      required: true
+  - type: textarea
+    id: passage
+    attributes:
+      label: 要核对的位置
+      description: 写明段落位置，或贴出有问题的一小段译文。
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: 问题与建议译法
+      description: 说明你看到的问题。有建议译法的话也可以写在这里。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 原文依据
+      description: 可附出处链接、页码或必要的原文短句。

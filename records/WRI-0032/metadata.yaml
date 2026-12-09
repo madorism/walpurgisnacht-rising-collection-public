@@ -1,0 +1,35 @@
+id: WRI-0032
+legacy_ids:
+- G16-A32
+title_original: Intervista Madoka Magica – Lucca Comics 2026
+title_zh: 久保田光俊、川田和树、石川达也｜卢卡首映访谈
+type: interview
+published_at: null
+source_language: it
+participants:
+- name: 久保田光俊
+  role: interviewee
+- name: 川田和树
+  role: interviewee
+- name: 石川达也
+  role: interviewee
+byline: null
+sources:
+- role: original_publication
+  urls:
+  - https://www.gamesource.it/editoriali/intervista-madoka-magica-lucca-comics/
+raw_files: []
+translation:
+  basis: original
+  method: ai
+  note: 本次依据所存原文由AI重译、逐段校订（非人工审定）
+  review_note: 按所存原文重译；保留采访问答与发言；网页导航、推荐区等不作为正文
+status:
+  original: available
+  completeness: unverified
+  translation: complete
+  review: ai_revised
+notes:
+- 旧版称从可用阅读结果恢复；无HTML，恢复过程记录不足，尚待原站或录音复核
+- 按所存分页记录；本轮未逐页重抓
+- 仅继承旧版恢复文本，缺原网页及可复现恢复证据；不能据此确认文本真实性。

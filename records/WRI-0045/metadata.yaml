@@ -1,0 +1,30 @@
+id: WRI-0045
+legacy_ids:
+- G29-A45
+title_original: '【ふぁんも放送後記】ゲスト：梶浦由記(FictionJunction)さん（2026.9/5 OA #180）'
+title_zh: 主題曲《彼方》节目发言
+type: program_postscript
+published_at: null
+source_language: ja
+participants:
+- name: 梶浦由记
+  role: interviewee
+byline: null
+sources:
+- role: original_publication
+  urls:
+  - https://www.joqr.co.jp/qr/program/fmt/blog/181883/
+raw_files: []
+translation:
+  basis: original
+  method: ai
+  note: 本次依据所存原文由AI重译、逐段校订（非人工审定）
+  review_note: 按所存原文重译；保留采访问答与发言；网页导航、推荐区等不作为正文
+status:
+  original: available
+  completeness: unverified
+  translation: complete
+  review: ai_revised
+notes:
+- 沿用所存快照；本轮未重新访问核验全部原站
+- 按所存分页记录；本轮未逐页重抓

@@ -1,0 +1,30 @@
+id: WRI-0011
+legacy_ids:
+- G07-A11
+title_original: 野中藍：「まどか☆マギカ」は「人生の宝物」 13年ぶり新作に重圧 杏子への愛を胸に 新作「ワルプルギスの廻天」インタビュー
+title_zh: 野中蓝｜再次饰演杏子
+type: interview
+published_at: null
+source_language: ja
+participants:
+- name: 野中蓝
+  role: interviewee
+byline: 阿仁間満
+sources:
+- role: original_publication
+  urls:
+  - https://mantan-web.jp/article/20260824dog00m200072000a.html
+raw_files: []
+translation:
+  basis: original
+  method: ai
+  note: 本次依据所存原文由AI重译、逐段校订（非人工审定）
+  review_note: 按所存原文重译；保留采访问答与发言；网页导航、推荐区等不作为正文
+status:
+  original: available
+  completeness: unverified
+  translation: complete
+  review: ai_revised
+notes:
+- 沿用所存快照；本轮未重新访问核验全部原站
+- 按所存分页记录；本轮未逐页重抓

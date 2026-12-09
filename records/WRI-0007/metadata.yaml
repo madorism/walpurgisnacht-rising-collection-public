@@ -1,0 +1,32 @@
+id: WRI-0007
+legacy_ids:
+- G06-A07
+title_original: 「出会ってよかったと思えるような音楽を」梶浦由記氏が主題歌と音楽に込めた想い【『まどか☆マギカ〈ワルプルギスの廻天〉』インタビュー】
+title_zh: 梶浦由记｜配乐与主题曲的创作
+type: interview
+published_at: null
+source_language: ja
+participants:
+- name: 梶浦由记
+  role: interviewee
+byline: kato
+sources:
+- role: original_publication
+  urls:
+  - https://times.abema.tv/articles/-/10272016?page=1
+  - https://times.abema.tv/articles/-/10272016?page=2
+raw_files: []
+translation:
+  basis: existing_translation
+  method: unknown
+  note: 已有中文译文（简体转换）
+  review_note: 清除推荐区与重复标题，修正明显字词；保留已有译文，未作全篇逐句审定
+  url: https://times.abema.tv/zh/articles/-/10273508?page=1
+status:
+  original: available
+  completeness: unverified
+  translation: complete
+  review: partial
+notes:
+- 沿用所存快照；本轮未重新访问核验全部原站
+- 按所存分页记录；本轮未逐页重抓

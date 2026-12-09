@@ -1,0 +1,32 @@
+id: WRI-0021
+legacy_ids:
+- G08-A21
+title_original: 『まどか☆マギカ』最新作 新キャラを演じた若山詩音＆黒沢ともよ「ずっと議論してきたことの一つの答えがわかるかも」
+title_zh: 若山诗音×黑泽朋世｜新角色演员对谈
+type: interview
+published_at: null
+source_language: ja
+participants:
+- name: 若山诗音
+  role: interviewee
+- name: 黑泽朋世
+  role: interviewee
+byline: anan
+sources:
+- role: original_publication
+  urls:
+  - https://ananweb.jp/categories/entertainment/107940
+raw_files: []
+translation:
+  basis: original
+  method: ai
+  note: 本次依据所存原文由AI重译、逐段校订（非人工审定）
+  review_note: 按所存原文重译；保留采访问答与发言；网页导航、推荐区等不作为正文
+status:
+  original: available
+  completeness: unverified
+  translation: complete
+  review: ai_revised
+notes:
+- 沿用所存快照；本轮未重新访问核验全部原站
+- 按所存分页记录；本轮未逐页重抓

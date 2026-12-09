@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: 具体材料请优先引用原出处，同时注明 WRI 编号及 Git 提交版本。
+title: 瓦尔普吉斯的回天官方及媒体一手资料集
+type: dataset
+repository-code: https://github.com/madorism/walpurgisnacht-rising-collection-public
+authors:
+- name: madorism

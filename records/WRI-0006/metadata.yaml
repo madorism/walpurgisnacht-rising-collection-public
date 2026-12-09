@@ -1,0 +1,31 @@
+id: WRI-0006
+legacy_ids:
+- G06-A06
+title_original: キーワードは「余白」…暁美ほむら役・斎藤千和が考える『魔法少女まどか☆マギカ』の魅力と自身の演技
+title_zh: 斋藤千和｜表演与留白
+type: interview
+published_at: null
+source_language: ja
+participants:
+- name: 斋藤千和
+  role: interviewee
+byline: kato
+sources:
+- role: original_publication
+  urls:
+  - https://times.abema.tv/articles/-/10272791?page=1
+  - https://times.abema.tv/articles/-/10272791?page=2
+raw_files: []
+translation:
+  basis: original
+  method: ai
+  note: 本次依据所存原文由AI重译、逐段校订（非人工审定）
+  review_note: 按所存原文重译；保留采访问答与发言；网页导航、推荐区等不作为正文
+status:
+  original: available
+  completeness: unverified
+  translation: complete
+  review: ai_revised
+notes:
+- 沿用所存快照；本轮未重新访问核验全部原站
+- 按所存分页记录；本轮未逐页重抓

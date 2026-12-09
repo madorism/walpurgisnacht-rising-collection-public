@@ -1,0 +1,33 @@
+id: WRI-0018
+legacy_ids:
+- G08-A18
+title_original: 『まどか☆マギカ』最新作の新デザインができるまで。 総監督・新房昭之×キャラクター原案・蒼樹うめ 対談 『まどか☆マギカ』最新作の新デザインができるまで。 総監督・新房昭之×キャラクター原案・蒼樹うめ
+  対談
+title_zh: 新房昭之×苍树梅｜新设计如何诞生
+type: interview
+published_at: null
+source_language: ja
+participants:
+- name: 新房昭之
+  role: interviewee
+- name: 苍树梅
+  role: interviewee
+byline: 尹秀姫（所存原文署名）
+sources:
+- role: original_publication
+  urls:
+  - https://news.livedoor.com/article/detail/32308685/
+raw_files: []
+translation:
+  basis: original
+  method: ai
+  note: 本次依据所存原文由AI重译、逐段校订（非人工审定）
+  review_note: 按所存原文重译；保留采访问答与发言；网页导航、推荐区等不作为正文
+status:
+  original: available
+  completeness: unverified
+  translation: complete
+  review: ai_revised
+notes:
+- 沿用所存快照；本轮未重新访问核验全部原站
+- 按所存分页记录；本轮未逐页重抓

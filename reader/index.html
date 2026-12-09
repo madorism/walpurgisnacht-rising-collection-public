@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>瓦尔普吉斯的回天 · 资料阅览室</title>
+  <link rel="stylesheet" href="reader.css">
+  <script src="reader.js" defer></script>
+</head>
+<body>
+<header><div class="wrap brand"><a href="#">资料阅览室</a><span>魔法少女小圆</span></div></header>
+<div class="wrap workspace">
+  <aside class="explorer" aria-label="资料目录">
+    <details id="explorer-panel" open>
+      <summary class="explorer-title">资料目录</summary>
+      <nav id="explorer-tree" aria-label="按来源浏览">
+        <p class="explorer-loading">正在读取目录…</p>
+      </nav>
+    </details>
+  </aside>
+  <main>
+  <section id="browse">
+    <div class="intro">
+      <h1>瓦尔普吉斯的回天</h1>
+      <p>查阅主创访谈、活动报道与节目后记，检索原文和简体中文译文。</p>
+    </div>
+    <form id="filters" role="search">
+      <label for="query">搜索资料</label>
+      <input id="query" type="search" placeholder="例如：虚渊玄、彼方、分镜" autocomplete="off">
+      <div class="filters">
+        <label>来源<select id="publisher"><option value="">全部来源</option></select></label>
+        <label>人物<select id="person"><option value="">全部人物</option></select></label>
+        <label>类型<select id="kind"><option value="">全部类型</option></select></label>
+        <label>正文状态<select id="coverage"><option value="">全部状态</option><option value="both">原文与译文</option><option value="chinese">仅有中文稿</option></select></label>
+        <button id="clear-filters" type="button" class="quiet">清除筛选</button>
+      </div>
+    </form>
+    <div class="navigation">
+      <nav aria-label="资料分类">
+        <button id="records" class="switch" type="button" aria-pressed="true">已收录资料</button>
+        <button id="leads" class="switch" type="button" aria-pressed="false">待补充资料</button>
+      </nav>
+      <p id="count" role="status">正在读取资料…</p>
+    </div>
+    <ul id="results" aria-label="搜索结果"></ul>
+  </section>
+  <section id="detail" hidden></section>
+  </main>
+</div>
+</body>
+</html>

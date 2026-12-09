@@ -1,0 +1,30 @@
+id: WRI-0027
+legacy_ids:
+- G11-A27
+title_original: 『まどか☆マギカ』脚本の虚淵玄「セカイ系は時代遅れ」実感 １０年前始動の新作「いつもの癖」は控えめに
+title_zh: 虚渊玄｜企划、剧本修改与结局
+type: interview
+published_at: null
+source_language: ja
+participants:
+- name: 虚渊玄
+  role: interviewee
+byline: 高坂真喜子（共同通信）
+sources:
+- role: original_publication
+  urls:
+  - https://www.kobe-np.co.jp/news/zenkoku/entertainment/202609/0020810654.shtml
+raw_files: []
+translation:
+  basis: original
+  method: ai
+  note: 本次依据所存原文由AI重译、逐段校订（非人工审定）
+  review_note: 按所存原文重译；保留采访问答与发言；网页导航、推荐区等不作为正文
+status:
+  original: available
+  completeness: unverified
+  translation: complete
+  review: ai_revised
+notes:
+- 沿用所存快照；本轮未重新访问核验全部原站
+- 按所存分页记录；本轮未逐页重抓

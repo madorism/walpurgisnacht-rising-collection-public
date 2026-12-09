@@ -1,0 +1,30 @@
+id: WRI-0015
+legacy_ids:
+- G07-A15
+title_original: 虚淵玄：「まどか☆マギカ」インタビュー 代表作だが「自分一人の作品ではない」 新作「ワルプルギスの廻天」は劇団イヌカレーのアイデアノートから
+title_zh: 虚渊玄｜构思笔记与制作协作
+type: interview
+published_at: null
+source_language: ja
+participants:
+- name: 虚渊玄
+  role: interviewee
+byline: 阿仁間満
+sources:
+- role: original_publication
+  urls:
+  - https://mantan-web.jp/article/20260910dog00m200080000a.html
+raw_files: []
+translation:
+  basis: original
+  method: ai
+  note: 本次依据所存原文由AI重译、逐段校订（非人工审定）
+  review_note: 按所存原文重译；保留采访问答与发言；网页导航、推荐区等不作为正文
+status:
+  original: available
+  completeness: unverified
+  translation: complete
+  review: ai_revised
+notes:
+- 沿用所存快照；本轮未重新访问核验全部原站
+- 按所存分页记录；本轮未逐页重抓

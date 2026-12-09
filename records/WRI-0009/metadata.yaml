@@ -1,0 +1,31 @@
+id: WRI-0009
+legacy_ids:
+- G07-A09
+title_original: 斎藤千和：「まどか☆マギカ」が教えてくれたこと 「最高の幸運であり宝物」 「ワルプルギスの廻天」インタビュー
+title_zh: 斋藤千和｜《小圆》教会我的事
+type: interview
+published_at: null
+source_language: ja
+participants:
+- name: 斋藤千和
+  role: interviewee
+byline: 阿仁間満
+sources:
+- role: original_publication
+  urls:
+  - https://mantan-web.jp/article/20260824dog00m200069000a.html
+raw_files: []
+translation:
+  basis: existing_translation
+  method: unknown
+  note: Bangumi转载译文，原帖标注powered by DeepSeek；本次清理并参照日文修订
+  review_note: 逐段参照所存日文修正叙述人称与段落；非独立人工审定
+  url: https://bgm.tv/blog/379098
+status:
+  original: available
+  completeness: unverified
+  translation: complete
+  review: partial
+notes:
+- 沿用所存快照；本轮未重新访问核验全部原站
+- 按所存分页记录；本轮未逐页重抓

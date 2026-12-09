@@ -1,0 +1,231 @@
+leads:
+- id: LEAD-A22
+  legacy_id: G08-A22
+  title: anan No.2510 原刊目录与电子版
+  source_urls:
+  - https://magazineworld.jp/anan/anan-2510/
+  evidence_files: []
+  status: unresolved
+  next_step: 网刊4篇齐备。早期追踪表记载纸本专题从第53页起，待取得原刊核对页码及纸本与网刊的内容。
+  publication_id: PUB-0001
+  web_id: WEB-0003
+  participants_hint:
+    text: 新房昭之、苍树梅、虚渊玄、泥犬、悠木碧、斋藤千和、若山诗音、黑泽朋世
+    status: unverified
+    source_file: research/legacy-participants.json
+    source_group: G08
+    note: 原样继承旧清单的人物线索；未以原刊目录或当期节目重新核实，不作为已确认篇目或参与者。
+- id: LEAD-A23
+  legacy_id: G08-A23
+  title: anan No.2510 电子版商品页
+  source_urls:
+  - https://honto.jp/ebook/pd_35760982.html
+  evidence_files: []
+  status: unresolved
+  next_step: 网刊4篇齐备。早期追踪表记载纸本专题从第53页起，待取得原刊核对页码及纸本与网刊的内容。
+  publication_id: PUB-0001
+  web_id: WEB-0003
+  participants_hint:
+    text: 新房昭之、苍树梅、虚渊玄、泥犬、悠木碧、斋藤千和、若山诗音、黑泽朋世
+    status: unverified
+    source_file: research/legacy-participants.json
+    source_group: G08
+    note: 原样继承旧清单的人物线索；未以原刊目录或当期节目重新核实，不作为已确认篇目或参与者。
+- id: LEAD-A33
+  legacy_id: G17-A33
+  title: 官方剧场场刊
+  source_urls:
+  - https://www.madoka-magica.com/wr/goods/?item_id=12342
+  evidence_files: []
+  status: unresolved
+  next_step: 已有场刊虚渊玄篇中文转载，待补其日文原页及其余采访。早期追踪表称普通版和特装版采访目录相同，待取得两个版本的目录核对。
+  publication_id: PUB-0002
+  participants_hint:
+    text: 谷口淳一郎、宫本幸裕、虚渊玄、梶浦由记、苍树梅、悠木碧、斋藤千和、古川知宏、川田和树、新房昭之、久保田光俊、岩上敦宏
+    status: unverified
+    source_file: research/legacy-participants.json
+    source_group: G17
+    note: 原样继承旧清单的人物线索；未以原刊目录或当期节目重新核实，不作为已确认篇目或参与者。
+- id: LEAD-A34
+  legacy_id: G18-A34
+  title: 2026 年 9 月号
+  source_urls:
+  - https://webnewtype.com/news/info/entry-47963.html
+  evidence_files: []
+  status: unresolved
+  next_step: Newtype 2026年9月号：缺石川达也采访原页、准确页码与可核对译文。
+  publication_id: PUB-0003
+  participants_hint:
+    text: 石川达也
+    status: unverified
+    source_file: research/legacy-participants.json
+    source_group: G18
+    note: 原样继承旧清单的人物线索；未以原刊目录或当期节目重新核实，不作为已确认篇目或参与者。
+- id: LEAD-A35
+  legacy_id: G19-A35
+  title: 2026 年 10 月号
+  source_urls:
+  - https://webnewtype.com/news/info/entry-47996.html
+  evidence_files: []
+  status: unresolved
+  next_step: Newtype 2026年10月号：缺新房、虚渊、苍树、梶浦及九位声优专题原页；目录不能替代正文。
+  publication_id: PUB-0004
+  participants_hint:
+    text: 新房昭之、虚渊玄、苍树梅、梶浦由记及九位声优
+    status: unverified
+    source_file: research/legacy-participants.json
+    source_group: G19
+    note: 原样继承旧清单的人物线索；未以原刊目录或当期节目重新核实，不作为已确认篇目或参与者。
+- id: LEAD-A36
+  legacy_id: G20-A36
+  title: Vol. 9
+  source_urls:
+  - https://screenonline.jp/_ct/17859690
+  evidence_files: []
+  status: unresolved
+  next_step: 已有宫本幸裕篇中文转载，待补日文原页及其余采访。出版社目录另列新房昭之 × 虚渊玄回顾《叛逆的物语》的对谈（原题：『まどか☆マギカ』の重み、その現在地），该篇的日文原页与中文译文均待补。
+  publication_id: PUB-0005
+  participants_hint:
+    text: 宫本幸裕、虚渊玄、苍树梅、梶浦由记、鹤冈阳太及九位声优等
+    status: unverified
+    source_file: research/legacy-participants.json
+    source_group: G20
+    note: 原样继承旧清单的人物线索；未以原刊目录或当期节目重新核实，不作为已确认篇目或参与者。
+- id: LEAD-A37
+  legacy_id: G21-A37
+  title: 2026 年 10 月号
+  source_urls:
+  - https://bookwalker.jp/de6feaef25-d26b-40f9-94a2-95c96c59a9a7/
+  evidence_files: []
+  status: unresolved
+  next_step: Comptiq：缺斋藤千和等对应专访原页；先凭原刊目录确认期号、页码及篇目边界。
+  publication_id: PUB-0006
+  participants_hint:
+    text: 斋藤千和
+    status: unverified
+    source_file: research/legacy-participants.json
+    source_group: G21
+    note: 原样继承旧清单的人物线索；未以原刊目录或当期节目重新核实，不作为已确认篇目或参与者。
+- id: LEAD-A38
+  legacy_id: G22-A38
+  title: Vol. 95 主创采访与泥犬评论
+  source_urls:
+  - https://www.s-ss-s.com/s/95
+  - https://bookwalker.jp/de828e9dd9-51b7-4a56-81a0-292b8af019b4/
+  evidence_files: []
+  status: unresolved
+  next_step: 季刊S Vol.95：有4篇中文转载／设计说明，缺全部对应日文原页，不能把评论说明均称为问答采访。
+  publication_id: PUB-0007
+  participants_hint:
+    text: 新房昭之、虚渊玄、苍树梅、泥犬
+    status: unverified
+    source_file: research/legacy-participants.json
+    source_group: G22
+    note: 原样继承旧清单的人物线索；未以原刊目录或当期节目重新核实，不作为已确认篇目或参与者。
+- id: LEAD-A39
+  legacy_id: G23-A39
+  title: 2026 年 11 月号长访
+  source_urls:
+  - https://www.nylon.jp/sp_270
+  - https://www.kinokuniya.co.jp/f/dsg-08-EK-2613476
+  evidence_files: []
+  status: unresolved
+  next_step: NYLON JAPAN：缺川田和树长访原页、页码与可核对译文。
+  publication_id: PUB-0008
+  participants_hint:
+    text: 川田和树
+    status: unverified
+    source_file: research/legacy-participants.json
+    source_group: G23
+    note: 原样继承旧清单的人物线索；未以原刊目录或当期节目重新核实，不作为已确认篇目或参与者。
+- id: LEAD-A40
+  legacy_id: G24-A40
+  title: Vol. 340 的 16 页制作专题
+  source_urls:
+  - https://cgworld.jp/magazine/cgw340.html
+  evidence_files: []
+  status: unresolved
+  next_step: CGWORLD vol.340（2026年12月号）：目录确认16页专题，包括宫本幸裕采访、SHAFT／TriSlash／KAYAC的3DCG与VFX制作、泥犬异空间设计。缺专题原页，不能把16页都算采访。
+  publication_id: PUB-0009
+  participants_hint:
+    text: 宫本幸裕、泥犬及制作团队
+    status: unverified
+    source_file: research/legacy-participants.json
+    source_group: G24
+    note: 原样继承旧清单的人物线索；未以原刊目录或当期节目重新核实，不作为已确认篇目或参与者。
+- id: LEAD-A41
+  legacy_id: G25-A41
+  title: 《回天》特别号
+  source_urls:
+  - https://note.com/madoka_magica/n/ncc49767bd6fb
+  - https://www.famitsu.com/article/202608/84070
+  evidence_files: []
+  status: unresolved
+  next_step: 已补 Famitsu 发行报道，其中刊载报知新闻社通稿。特别号为全彩24页，共四款封面。待补完整目录、采访正文及页码。
+  publication_id: PUB-0010
+  participants_hint:
+    text: 新房昭之、虚渊玄、悠木碧等
+    status: unverified
+    source_file: research/legacy-participants.json
+    source_group: G25
+    note: 原样继承旧清单的人物线索；未以原刊目录或当期节目重新核实，不作为已确认篇目或参与者。
+- id: LEAD-A42
+  legacy_id: G26-A42
+  title: 2026 年 8 月 26 日夕刊
+  source_urls:
+  - https://ndlsearch.ndl.go.jp/rnavi/newspapers/post_1088
+  evidence_files: []
+  status: unresolved
+  next_step: 读卖新闻popstyle：数据库指南不是采访；缺准确刊日、版面、标题及正文。
+  publication_id: PUB-0011
+  participants_hint:
+    text: 悠木碧、斋藤千和
+    status: unverified
+    source_file: research/legacy-participants.json
+    source_group: G26
+    note: 原样继承旧清单的人物线索；未以原刊目录或当期节目重新核实，不作为已确认篇目或参与者。
+- id: LEAD-A46
+  legacy_id: G30-A46
+  title: 公开后视频访谈
+  source_urls:
+  - https://www.cinematoday.jp/video/VIYPUHSCx23mCs
+  evidence_files: []
+  status: unresolved
+  next_step: Cinema Today：只有视频介绍页，缺字幕或完整转写。
+  web_id: WEB-0014
+  participants_hint:
+    text: 悠木碧、斋藤千和
+    status: unverified
+    source_file: research/legacy-participants.json
+    source_group: G30
+    note: 原样继承旧清单的人物线索；未以原刊目录或当期节目重新核实，不作为已确认篇目或参与者。
+- id: LEAD-A47
+  legacy_id: G31-A47
+  title: 《802 Palette》留言
+  source_urls:
+  - https://funky802.com/site/blog/1625
+  evidence_files: []
+  status: unresolved
+  next_step: FM802：仅节目入口线索，缺具体期次、留言／录音／文字正文。
+  web_id: WEB-0015
+  participants_hint:
+    text: 斋藤千和
+    status: unverified
+    source_file: research/legacy-participants.json
+    source_group: G31
+    note: 原样继承旧清单的人物线索；未以原刊目录或当期节目重新核实，不作为已确认篇目或参与者。
+- id: LEAD-A48
+  legacy_id: G32-A48
+  title: 《东海オンエアラジオ＋》
+  source_urls:
+  - https://www.tokairadio.co.jp/program/toa/
+  evidence_files: []
+  status: unresolved
+  next_step: 东海电台：缺8月23日具体内容、录音与文字稿；节目首页不能替代当期内容。
+  web_id: WEB-0016
+  participants_hint:
+    text: 石川达也、高桥里美
+    status: unverified
+    source_file: research/legacy-participants.json
+    source_group: G32
+    note: 原样继承旧清单的人物线索；未以原刊目录或当期节目重新核实，不作为已确认篇目或参与者。
