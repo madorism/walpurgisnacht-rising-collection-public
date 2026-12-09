@@ -48,7 +48,7 @@ def main():
     write(ROOT/'catalog/缺漏索引.md','\n'.join(lines)+'\n')
     write(ROOT/'catalog/records.jsonl',''.join(json.dumps(r,ensure_ascii=False)+'\n' for r in rows))
     with (ROOT/'catalog/records.csv').open('w',encoding='utf-8-sig',newline='') as f:
-        w=csv.writer(f);w.writerow(['id','title','type','participants','source','original','translation','review','path'])
+        w=csv.writer(f, lineterminator='\n');w.writerow(['id','title','type','participants','source','original','translation','review','path'])
         for r in rows:w.writerow([r['id'],r['title_zh'],r['type'],'、'.join(p['name'] for p in r['participants']),'；'.join(x['name'] for x in r['memberships']),r['status']['original'],r['status']['translation'],r['status']['review'],r['path']])
     update_reading_folder(ROOT, rows)
     print(f'Generated indexes and Chinese reading copies: {len(rows)} records')
